@@ -1,0 +1,15 @@
+- [[https://jamiecollinson.com/blog/my-emacs-config/][my-emacs-config by Jamie Collinson]]
+- [[https://github.com/cocreature/dotfiles/blob/master/emacs/.emacs.d/emacs.org]]
+- https://github.com/waymondo/hemacs/blob/master/init.el
+- https://github.com/dfrib/emacs_setup
+- https://github.com/gbalats/dot-emacs/blob/master/init.el
+- https://github.com/belak/dotfiles/tree/master/emacs.d
+- https://github.com/yveszoundi/emacs.d/blob/master/bootstrap/startup.org
+- https://github.com/gicmo/dot-emacs/blob/master/init.el
+- https://github.com/behrica/emacs.d/blob/master/init.el
+- https://github.com/sriramkswamy/dotemacs/blob/master/init.el
+- https://github.com/larstvei/dot-emacs
+- https://sriramkswamy.github.io/dotemacs/
+- http://mescal.imag.fr/membres/arnaud.legrand/misc/init.php
+- https://github.com/manuel-uberti/.emacs.d/blob/master/lisp/mu-ivy.el
+- https://github.com/kaushalmodi/.emacs.d
