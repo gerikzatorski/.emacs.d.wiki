@@ -1,5 +1,5 @@
-- [[https://jamiecollinson.com/blog/my-emacs-config/][my-emacs-config by Jamie Collinson]]
-- [[https://github.com/cocreature/dotfiles/blob/master/emacs/.emacs.d/emacs.org]]
+- https://jamiecollinson.com/blog/my-emacs-config/
+- https://github.com/cocreature/dotfiles/blob/master/emacs/.emacs.d/emacs.org
 - https://github.com/waymondo/hemacs/blob/master/init.el
 - https://github.com/dfrib/emacs_setup
 - https://github.com/gbalats/dot-emacs/blob/master/init.el
