@@ -1,1 +1,3 @@
-Welcome to the .emacs.d wiki!
+## References
+
+* http://ergoemacs.org/emacs/emacs.html
